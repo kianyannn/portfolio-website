@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Personal Portfolio Website </a>
+
+        <nav>
+            <a href="#home" class="active"> Home / About Me</a>
+            <a href="#projects-content" >Projects / Portfolio</a>
+            <a href="#contact" >Contact / Resume</a>
+        </nav>
+    </header>
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="Formal-pic.jfif" alt="">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's Me, <span>Kian!</span></h1>
+            <p>A first-year Computer Science student at Camarines Sur Polythecnic Colleges. 
+                I'm currently building my foundation skills in Python, HTML and CSS. 
+                I'm Excited about collaborating on ptojects and contributing to the tech community!</p>
+            </div>
+        </div>
+    </section>
+    <div class="projects-content" id="projects-content">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="VendingMachine.png" alt="Project 1">
+                <h3>MiniMachine</h3>
+                <p>A real-life computing problem that invloves natural repition, decision-making, or reduction into smaller subproblems.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="3D-Graphic.png" alt="3D-Graphic">
+                <h3>3D graphic transformation program</h3>
+                <p>A geometric shapes in 3D space using fundamental Linear Algebra operations such as translation, rotation, scaling, and reflection.</p>
+                <a href="https://youtu.be/Dy7oNcxXTk4?si=j2y3q_Q-UqIgPmgd" class="project-link" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="project3.jpg" alt="Project 3">
+                <h3>Project Title 3</h3>
+                <p>Description of your project goes here.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="contact-content">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out to me!</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p>Email: kian.charles.borja@gmail.com</p>
+            <p>Phone: 0931017400</p>
+        </div>
+    </div>
+</section>
+</body>
+</html>
