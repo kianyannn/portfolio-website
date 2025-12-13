@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <title>Portfolio Website</title>
 </head>
@@ -19,55 +20,86 @@
     </header>
     <section class="home" id="home">
         <div class="home-img">
-            <img src="Formal-pic.jfif" alt="">
+            <img src="son.jfif" alt="">
         </div>
         <div class="home-content">
             <h1>Hi, It's Me, <span>Kian!</span></h1>
             <p>A first-year Computer Science student at Camarines Sur Polythecnic Colleges. 
                 I'm currently building my foundation skills in Python, HTML and CSS. 
-                I'm Excited about collaborating on ptojects and contributing to the tech community!</p>
+                I'm Excited about collaborating on projects and contributing to the tech community!</p>
+            
+            
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+    <section class="projects" id="projects-content">
+        <div class="projects-content">
+            <h2>My <span>Projects</span></h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="VendingMachine.png" alt="Project 1">
+                    <h3>MiniMachine</h3>
+                    <p>A real-life computing problem that invloves natural repition, decision-making, or reduction into smaller subproblems.</p>
+                    <a href="https://github.com/kianyannn/Fundamentals/blob/main/MiniMachine_Borja_KianCharles.py" class="project-link" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <img src="3D-Graphic.png" alt="3D-Graphic">
+                    <h3>3D graphic transformation program</h3>
+                    <p>A geometric shapes in 3D space using fundamental Linear Algebra operations such as translation, rotation, scaling, and reflection.</p>
+                    <a href="https://youtu.be/Dy7oNcxXTk4?si=j2y3q_Q-UqIgPmgd" class="project-link" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <img src="Inner-product.png" alt="Project 3">
+                    <h3> Inner Product Spaces and Orthogonality</h3>
+                    <p>Orthogonal vectors, Gram-Schmidt process, and their use in data compression and signal processing.</p>
+                    <a href="https://youtu.be/CcRH8iIFbbs?si=B7yOSmfug-WIUUfu" class="project-link" target="_blank">View Project</a>
+                </div>
             </div>
         </div>
     </section>
-    <div class="projects-content" id="projects-content">
-        <h2>My Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-                <img src="VendingMachine.png" alt="Project 1">
-                <h3>MiniMachine</h3>
-                <p>A real-life computing problem that invloves natural repition, decision-making, or reduction into smaller subproblems.</p>
-                <a href="#" class="project-link">View Project</a>
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            
+            <div class="resume-section">
+                <h3>Kian Charles Borja</h3>
             </div>
-            <div class="project-card">
-                <img src="3D-Graphic.png" alt="3D-Graphic">
-                <h3>3D graphic transformation program</h3>
-                <p>A geometric shapes in 3D space using fundamental Linear Algebra operations such as translation, rotation, scaling, and reflection.</p>
-                <a href="https://youtu.be/Dy7oNcxXTk4?si=j2y3q_Q-UqIgPmgd" class="project-link" target="_blank">View Project</a>
+            
+            <div class="resume-section">
+                <h4>Contact Information</h4>
+                <p>Phone: 0931017400</p>
+                <p>Email: kian.charles.borja@gmail.com</p>
             </div>
-            <div class="project-card">
-                <img src="project3.jpg" alt="Project 3">
-                <h3>Project Title 3</h3>
-                <p>Description of your project goes here.</p>
-                <a href="#" class="project-link">View Project</a>
+            
+            <!-- Social Media Icons -->
+            <div class="social-icons">
+                <h4></h4>
+                <a href="https://github.com/kianyannn" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://facebook.com/kian.charles.borja/" target="_blank" title="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://instagram.com/kianchrls/" target="_blank" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+
+            <div class="resume-section">
+                <h4>Education</h4>
+                <p><strong>Camarines Sur Polytechnic Colleges</strong></p>
+                <p>Bachelor of Science in Computer Science</p>
+                <p>First Year Student</p>
+            </div>
+            
+            <div class="resume-section">
+                <h4>Key Skills</h4>
+                <ul>
+                    <li>Python Programming</li>
+                    <li>HTML & CSS</li>
+                    <li>Problem Solving</li>
+                </ul>
             </div>
         </div>
-    </div>
-</section>
-<section class="contact" id="contact">
-    <div class="contact-content">
-        <h2>Contact Me</h2>
-        <p>Feel free to reach out to me!</p>
-        <form class="contact-form">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea placeholder="Your Message" rows="5" required></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-        <div class="contact-info">
-            <p>Email: kian.charles.borja@gmail.com</p>
-            <p>Phone: 0931017400</p>
-        </div>
-    </div>
-</section>
+    </section>
 </body>
 </html>
